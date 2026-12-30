@@ -1,0 +1,40 @@
+/* Animated premium background */
+
+.stApp,
+[data-testid="stAppViewContainer"] {
+    background: linear-gradient(
+        -45deg,
+        #eef4ff,
+        #e9e7ff,
+        #f4edff,
+        #e6f7ff
+    ) !important;
+
+    background-size: 400% 400% !important;
+    animation: premiumBackground 18s ease infinite;
+}
+
+@keyframes premiumBackground {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background: #ffffff !important;
+}
+
+/* Content cards */
+[data-testid="stMetric"],
+[data-testid="stForm"] {
+    background: rgba(255,255,255,0.90) !important;
+    border: 1px solid #e3e8f5;
+    border-radius: 16px;
+}
+
+/* Text visibility */
+.stApp, .stApp p, .stApp label,
+.stApp h1, .stApp h2, .stApp h3 {
+    color: #25304a;
+}
